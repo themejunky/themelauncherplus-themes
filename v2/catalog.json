@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-30T09:39:58Z",
+  "generatedAt": "2026-12-01T18:13:53Z",
   "product": "theme_launcher_plus",
   "schemaVersion": 1,
   "themes": [
@@ -1773,6 +1773,32 @@
     },
     {
       "bundled": false,
+      "category": "dark",
+      "enabled": true,
+      "id": "belfry_vigilante",
+      "isNew": true,
+      "packageSize": 2544271,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/belfry_vigilante/package/5a9048d43a3327a3295ab25159ce71ceb0bf5408233811b434569a351ce438bd.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/belfry_vigilante/preview/4577fa6c93eaf41a751ae639e38b2a25397e8c569de06d23c6bc94527d5b0b55.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/belfry_vigilante/preview/0ac26ff9ac28c0b280532465b3b63953fb100b1dce6ae3178266e9127954b06b.webp"
+      ],
+      "sortOrder": 700,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/belfry_vigilante/thumb/7cc9266f97fb4fb024e59fa9d3348f8a23be5a1b0c6c3b70eca073720e13dec0.webp",
+      "title": {
+        "de": "Wächter im Glockenturm",
+        "en": "Belfry Vigilante",
+        "es": "Vigilante del campanario",
+        "fr": "Justicier du beffroi",
+        "it": "Vigilante del campanile",
+        "pt": "Vigilante do campanário",
+        "ro": "Justițiarul din clopotniță"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
       "category": "minimal",
       "enabled": true,
       "id": "ln29_glass_home",
@@ -1794,6 +1820,370 @@
         "it": "Casa di vetro",
         "pt": "Lar de vidro",
         "ro": "Acasă în sticlă"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "space",
+      "enabled": true,
+      "id": "skyline_alliance",
+      "isNew": true,
+      "packageSize": 2214103,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyline_alliance/package/a5b3045af62bfedf84d343a310180f0abb80c03cf809dbabc6d1653bd5310c2b.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyline_alliance/preview/f64e554cc6b463fdb4f6dc06c8668438e9d76886d986365366517ff62fb5e678.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyline_alliance/preview/b2933e7df22d5657341e4224b76bf6cce5702fe09848cb2484bcc8149c2b99e7.webp"
+      ],
+      "sortOrder": 710,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyline_alliance/thumb/0b0cc75423256529434bdc8b52ec00fd0c07a3ec0d63127e3aa8ecae3263c848.webp",
+      "title": {
+        "de": "Skyline-Allianz",
+        "en": "Skyline Alliance",
+        "es": "Alianza del Horizonte",
+        "fr": "Alliance des Cimes",
+        "it": "Alleanza dello Skyline",
+        "pt": "Aliança do Horizonte",
+        "ro": "Alianța Orizontului"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "nature",
+      "enabled": true,
+      "id": "tidewall_guardian",
+      "isNew": true,
+      "packageSize": 2706086,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/tidewall_guardian/package/0e27f077ec6b27d33683494d9f14867bb97d9d880200fe964c6f7abbaf32c280.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/tidewall_guardian/preview/99b7d9e69e8964c1a5da80c5bc52f094a08176a1b814a3b53cf9fc1775d93aa9.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/tidewall_guardian/preview/523d78b1e831d2eef95240871acfe7b3a5748e7130c1bb2a07ad78a352e0d532.webp"
+      ],
+      "sortOrder": 720,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/tidewall_guardian/thumb/7eb4bd8cb0668450f335e6a18a52b742685efd1a1b6785ba36a20127fcc26292.webp",
+      "title": {
+        "de": "Hüter der Flutwand",
+        "en": "Tidewall Guardian",
+        "es": "Guardián de la Marea",
+        "fr": "Gardien des Marées",
+        "it": "Guardiano della Marea",
+        "pt": "Guardião das Marés",
+        "ro": "Gardianul Valurilor"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "colorful",
+      "enabled": true,
+      "id": "skyrail_speedster",
+      "isNew": true,
+      "packageSize": 2484488,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyrail_speedster/package/b92a711d0311e7d1f24a96d5d42fb546ccaea44c76846986cc3a7057ff3efca8.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyrail_speedster/preview/4a3af2eab984825a7e6bf3c7b1e2b0b9c4ca68b2dea2e622164064575508d428.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyrail_speedster/preview/60b9a0e384d249425de0bc7aab5c139c148ba2528a4b30402d65fe77e5dcd716.webp"
+      ],
+      "sortOrder": 730,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/skyrail_speedster/thumb/b06cab62f7965efba6f0ab41d13643b1a45415656b5ed32600b18dcc4831895a.webp",
+      "title": {
+        "de": "Skyrail-Sprinter",
+        "en": "Skyrail Speedster",
+        "es": "Velocista del Tren Aéreo",
+        "fr": "Bolide du Rail Céleste",
+        "it": "Velocista della Sopraelevata",
+        "pt": "Velocista do Trilho",
+        "ro": "Fulgerul de pe Șine"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "handcrafted",
+      "enabled": true,
+      "id": "candlelit_academy",
+      "isNew": true,
+      "packageSize": 2450753,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/candlelit_academy/package/b97320d06cb7ac0ba2ee6e443739145ed102d75612f1db4200c0273dd913d99e.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/candlelit_academy/preview/b41060108e27d506b75c1dcb85070aadce12db75d569b3c656595abf6b13b7ae.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/candlelit_academy/preview/8ba3f0755073f068deae5b81f6be845bec8c5e54118810bb0883d583957b62e4.webp"
+      ],
+      "sortOrder": 740,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/candlelit_academy/thumb/61139af150f1fb71e47d9b78cf5ca65a49bcaa9206b1e3f77b5ea9ce5bbb231c.webp",
+      "title": {
+        "de": "Akademie im Kerzenschein",
+        "en": "Candlelit Academy",
+        "es": "Academia de las Velas",
+        "fr": "Académie des Chandelles",
+        "it": "Accademia delle Candele",
+        "pt": "Academia das Velas",
+        "ro": "Academia Lumânărilor"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "luxury",
+      "enabled": true,
+      "id": "glacier_throne",
+      "isNew": true,
+      "packageSize": 3039167,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/glacier_throne/package/1d5affec0d8051a34d54db53f9ef36ff050e810ac3054b078d090ae87624f242.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/glacier_throne/preview/7aef05512b72f7bbeb13b1bfb4bd0620bdf5b89b66cf5ce0f6bf305932eaa6b8.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/glacier_throne/preview/c41ccc4160c2e06e8ab1acc37eb9e5c634314b71211b12c5c422f47ec3f493c0.webp"
+      ],
+      "sortOrder": 750,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/glacier_throne/thumb/93d16b602e96dc40717a6f9aa4579cfc3a0d3065936bb79f99698e80edbea5e3.webp",
+      "title": {
+        "de": "Gletscherthron",
+        "en": "Glacier Throne",
+        "es": "Trono Glaciar",
+        "fr": "Trône des Glaces",
+        "it": "Trono di Ghiaccio",
+        "pt": "Trono Glacial",
+        "ro": "Tronul de Gheață"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "nature",
+      "enabled": true,
+      "id": "ghostwake_galleon",
+      "isNew": true,
+      "packageSize": 2589493,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/ghostwake_galleon/package/b5df494fd6774c42ec351eb14f43b71c95ac40705a7d30399bed134f26600312.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/ghostwake_galleon/preview/9453721b840bc37b14ca6051ecef51f4ab14eb591a807a101c76672c60cdf833.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/ghostwake_galleon/preview/08c0ba8c89a17eaf6d426835843d6b2e5495b13e3dd663ca561ff85d4b9ea62f.webp"
+      ],
+      "sortOrder": 760,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/ghostwake_galleon/thumb/16eba3d0a9ef3d89aba3e76b903cab535844a8a2c481047c88f7c8880defa444.webp",
+      "title": {
+        "de": "Geistergaleone",
+        "en": "Ghostwake Galleon",
+        "es": "Galeón Fantasma",
+        "fr": "Galion Fantôme",
+        "it": "Galeone Fantasma",
+        "pt": "Galeão Fantasma",
+        "ro": "Galionul Fantomă"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "space",
+      "enabled": true,
+      "id": "sundrift_empire",
+      "isNew": true,
+      "packageSize": 2484661,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/sundrift_empire/package/60ce07d056b80affe9a2bf9c2a1aac12a36d9d7890bdce424887d3da114cec26.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/sundrift_empire/preview/52c131455950b67c3db1a9c7ed00ffc4a9b652117cf1c189035a026433ba318b.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/sundrift_empire/preview/52c131455950b67c3db1a9c7ed00ffc4a9b652117cf1c189035a026433ba318b.webp"
+      ],
+      "sortOrder": 770,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/sundrift_empire/thumb/0d6c6edb2dedbcb8f874689b579e997271d07b801e67f0302c090584b631593d.webp",
+      "title": {
+        "de": "Dünenimperium",
+        "en": "Sundrift Empire",
+        "es": "Imperio de las Dunas",
+        "fr": "Empire des Dunes",
+        "it": "Impero delle Dune",
+        "pt": "Império das Dunas",
+        "ro": "Imperiul Dunelor"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "space",
+      "enabled": true,
+      "id": "orbital_bounty",
+      "isNew": true,
+      "packageSize": 2490634,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/orbital_bounty/package/a9a4d067816f7c4ef196f8917d0db6405aeab0996b546102f7b204be297b3f8b.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/orbital_bounty/preview/cc46f9be02e1d66e2de6bf76dda423436278ea1a8335cee9769362e007006ba6.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/orbital_bounty/preview/37a685a5909aad7584055f24b4371cae91d1bd26c186c4f42a6a594830f56258.webp"
+      ],
+      "sortOrder": 780,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/orbital_bounty/thumb/c7c7f5b7ba93f661bbf3ba20025d82609e8a0c65f315b347542ab2811bb62f13.webp",
+      "title": {
+        "de": "Orbitales Kopfgeld",
+        "en": "Orbital Bounty",
+        "es": "Recompensa Orbital",
+        "fr": "Prime Orbitale",
+        "it": "Taglia Orbitale",
+        "pt": "Recompensa Orbital",
+        "ro": "Recompensa Orbitală"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "space",
+      "enabled": true,
+      "id": "nebula_bridge",
+      "isNew": true,
+      "packageSize": 2126447,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/nebula_bridge/package/1a85001eecf93222b4adf63378001949623d90c9372e72b7314b5b313716a605.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/nebula_bridge/preview/66cafb99b8c6946cee02e3312d8da2bdcb4667a8d683bb2becbeea0253e82b2d.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/nebula_bridge/preview/260dba935579a71a8aafd4808e02cab942b46b2009fc9753d763ff2b3f3b5e3e.webp"
+      ],
+      "sortOrder": 790,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/nebula_bridge/thumb/81b404faabce089ce16b85bc6ea9508f70a31f2ad3e41eed84a5fb1c7a2addeb.webp",
+      "title": {
+        "de": "Nebelbrücke",
+        "en": "Nebula Bridge",
+        "es": "Puente de la Nebulosa",
+        "fr": "Passerelle Nébuleuse",
+        "it": "Ponte della Nebulosa",
+        "pt": "Ponte da Nebulosa",
+        "ro": "Puntea Nebuloasei"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "luxury",
+      "enabled": true,
+      "id": "velvet_syndicate",
+      "isNew": true,
+      "packageSize": 2029369,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/velvet_syndicate/package/ab4a6002fa8ba7ca4551e4daf44998ceb5c1eb05d3a373b5e151ef2591bcc2c1.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/velvet_syndicate/preview/56e69091d21269731d06f5077ec67f0838044380caeb7edd29e150f028b2f724.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/velvet_syndicate/preview/84dfd6b7ed31590cc5d7e5f6f488b391425753421e1f3dd01594ad66857a4433.webp"
+      ],
+      "sortOrder": 800,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/velvet_syndicate/thumb/d1925383f94ec5785b371630168286a9e3459b8ce277e03a4d6f1a6ce94b5dc2.webp",
+      "title": {
+        "de": "Samt-Syndikat",
+        "en": "Velvet Syndicate",
+        "es": "Sindicato de Terciopelo",
+        "fr": "Syndicat de Velours",
+        "it": "Sindacato di Velluto",
+        "pt": "Sindicato de Veludo",
+        "ro": "Sindicatul de Catifea"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "luxury",
+      "enabled": true,
+      "id": "palace_waltz",
+      "isNew": true,
+      "packageSize": 2754951,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/palace_waltz/package/c3752b1b2d9741a6255e74bcda1d40c4ed0f3e66b875e823e6f334e94aef09bf.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/palace_waltz/preview/e2f023dc3b7e24c33afd95475fb77c446ea6abe336bc76e56c15dd125d20b1bd.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/palace_waltz/preview/b931c023a2a76fbbe78fd2fb85781dfdaeed2b06dbbfc3e357770192696de41a.webp"
+      ],
+      "sortOrder": 810,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/palace_waltz/thumb/32a9d53369326bf9e16876986eabf7ad26a775cbfb89cf7e62f7b2f8969881cf.webp",
+      "title": {
+        "de": "Palastwalzer",
+        "en": "Palace Waltz",
+        "es": "Vals de Palacio",
+        "fr": "Valse du Palais",
+        "it": "Valzer a Palazzo",
+        "pt": "Valsa no Palácio",
+        "ro": "Vals la Palat"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "dark",
+      "enabled": true,
+      "id": "phantom_midway",
+      "isNew": true,
+      "packageSize": 2430567,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/phantom_midway/package/8cf7798fa832e88544d8c1077c288017309cc4f5337a47cee1077153eab5eac0.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/phantom_midway/preview/194ed3bd309b1555b2910cab9a7eb54b613249c0692082433d7ab315546ed614.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/phantom_midway/preview/9157c0c4ca4a47e1778fbda034a49881692307ed7336d1ca4d376446ffb359ac.webp"
+      ],
+      "sortOrder": 820,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/phantom_midway/thumb/81194381fe89b43f19ab07d7873dcba52d819a8ee301cbd7520c016d362fb333.webp",
+      "title": {
+        "de": "Geisterjahrmarkt",
+        "en": "Phantom Midway",
+        "es": "Feria Fantasma",
+        "fr": "Fête Foraine Fantôme",
+        "it": "Luna Park Fantasma",
+        "pt": "Parque Fantasma",
+        "ro": "Bâlciul Fantomă"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "dark",
+      "enabled": true,
+      "id": "zombie_rush_hour",
+      "isNew": true,
+      "packageSize": 2472908,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/zombie_rush_hour/package/d79c4064af8dbccf2f2908e9cdeb6810b9f6e6a7a680c828577050371531d5ea.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/zombie_rush_hour/preview/e703d8a0321c5865b7b49c4f66cb7bcf5ad8ce01472871cb1af1a6bd3e148df6.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/zombie_rush_hour/preview/53001afa1ac4c77387ad92260b05e488665f7162421f1371e58875b4e44aa86c.webp"
+      ],
+      "sortOrder": 830,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/zombie_rush_hour/thumb/013c192345138602828c7599f8851b1aa25b174eb4173888cc6d1a75033d4f1b.webp",
+      "title": {
+        "de": "Zombie-Rushhour",
+        "en": "Zombie Rush Hour",
+        "es": "Hora Punta Zombi",
+        "fr": "Heure de Pointe Zombie",
+        "it": "Ora di Punta Zombie",
+        "pt": "Hora do Rush Zumbi",
+        "ro": "Ora de Vârf a Zombilor"
+      },
+      "version": 1
+    },
+    {
+      "bundled": false,
+      "category": "luxury",
+      "enabled": true,
+      "id": "bullion_heist",
+      "isNew": true,
+      "packageSize": 3060631,
+      "packageUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/bullion_heist/package/c7ba3818e8a5d56c33f30ce2b7647173e4cfbd8251e11b0cf18b5b9a7f8b466d.tlptheme",
+      "premium": true,
+      "previewUrls": [
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/bullion_heist/preview/4b664d9c9187bbbf88632834fc297677d54145323de8917809bd6e29c910d8b8.webp",
+        "https://themejunky.github.io/themelauncherplus-themes/v2/themes/bullion_heist/preview/ecd13f24146ddcfc83d15f09864f6b38fa44f11e67d6bf93277a8060d85fc603.webp"
+      ],
+      "sortOrder": 840,
+      "thumbUrl": "https://themejunky.github.io/themelauncherplus-themes/v2/themes/bullion_heist/thumb/558b5d49435eb84a398f99a8ef445f21642f33476fbad380bba982337e8ef128.webp",
+      "title": {
+        "de": "Goldbarren-Coup",
+        "en": "Bullion Heist",
+        "es": "Golpe del Oro",
+        "fr": "Casse des Lingots",
+        "it": "Colpo dei Lingotti",
+        "pt": "Assalto ao Ouro",
+        "ro": "Jaful de Aur"
       },
       "version": 1
     }
